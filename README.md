@@ -1,50 +1,40 @@
-# Welcome to your Expo app 👋
+# Nishta
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+> Cross-platform mobile app for couples to connect through daily questions, games, and shared creative moments.
 
-## Get started
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Expo](https://img.shields.io/badge/Expo-54-000020.svg)](https://expo.dev/)
+[![React Native](https://img.shields.io/badge/React%20Native-0.81-61dafb.svg)](https://reactnative.dev/)
 
-1. Install dependencies
+## What is this?
 
-   ```bash
-   npm install
-   ```
+Nishta is a couples engagement app built with Expo and React Native. It helps partners stay connected through daily conversation prompts, interactive games, a shared drawing canvas, and a relationship timeline — all with haptic feedback for a tactile, personal experience.
 
-2. Start the app
+## Features
 
-   ```bash
-   npx expo start
-   ```
+- **Daily questions** — curated conversation prompts to spark meaningful discussions
+- **Interactive games** — tic-tac-toe, touch-based games for playful connection
+- **Drawing canvas** — shared scribble pad using React Native Skia
+- **Chat interface** — real-time messaging between partners
+- **Relationship timeline** — photo + memory scrapbook
+- **Haptic feedback** — expo-haptics for tactile interactions
+- **Animated hearts** — floating heart animations throughout the UI
 
-In the output, you'll find options to open the app in a
+## Tech Stack
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Expo 54, React Native 0.81, React 19, Firebase, React Navigation, React Native Skia, Expo Haptics
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+## Quick Start
 
 ```bash
-npm run reset-project
+git clone https://github.com/nnish16/Nishta.git
+cd Nishta
+npm install
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Scan the QR code with Expo Go on your phone, or press `i` for iOS Simulator / `a` for Android Emulator.
 
-## Learn more
+## License
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+[MIT](LICENSE) — Nishant Sarang
